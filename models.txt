@@ -1,0 +1,1 @@
+# No Hugging Face models required to be pre-fetched at runtime.
